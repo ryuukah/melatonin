@@ -5,51 +5,32 @@ const messageImage = document.querySelector(".message-image");
 
 const messages = [
   {
-    text: "Do you want lasagna"
+    text: "wat are we eating tonite"
   },
   {
-    text: "who is Flo and why is he texting you about your period"
+    text: "@martin WHY THE FUCK AREN'T YOU AT PRACTICE RN"
   },
   {
-    text: "Do you want lasagna"
+    text: "are we doing anpanman?"
   },
   {
-    text: "Gaeul says hi 🐶",
+    text: "LMAOOAOA",
     image: "gaeul.jpg",
     alt: "Gaeul saying hi"
   },
   {
-    text: "Gaeul says hi 🐶",
-    image: "gaeul.jpg",
-    alt: "Gaeul saying hi"
+    text: "james says its cold and to bring a jacket"
   },
   {
-    text: "It's cold, bring a jacket"
+    text: "does anyone want . a matcha"
   },
   {
-    text: "It's cold, bring a jacket"
-  },
-  {
-    text: "Do you want . a matcha"
-  },
-  {
-    text: "Do you want . a matcha"
-  },
-  {
-    text: "It looks pretty today",
+    text: "i'm eating your food @gayloser",
     image: "pretty.jpg",
     alt: "Snow-covered trees"
   },
   {
-    text: "It looks pretty today",
-    image: "pretty.jpg",
-    alt: "Snow-covered trees"
-  },
-  {
-    text: "who is Cloud Strife"
-  },
-  {
-    text: "who is Cloud Strife"
+    text: "we still on for run bts marathon tonight?"
   }
 ];
 
