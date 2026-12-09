@@ -37,7 +37,14 @@ body {
   background: linear-gradient(#c8c8c8 0%, #bcbcbc 100%);
   box-shadow: 0 3px 4px #777, 0 12px 22px rgba(0, 0, 0, .22);
   border: 1px solid #b2b2b2;
-  transition: height .25s ease;
+
+  cursor: pointer;
+  user-select: none;
+
+  transition:
+    height 0.3s ease,
+    transform 0.2s ease,
+    box-shadow 0.3s ease;
 }
 
 .profile {
@@ -88,6 +95,8 @@ body {
   border-radius: 9px;
   border: 2px solid #fff;
   box-shadow: 0 1px 3px #888;
+
+  animation: imageFade 0.4s ease;
 }
 
 .message-image {
@@ -104,6 +113,8 @@ body {
 .message-card.has-image .message-content {
   padding: 9px 9px 8px;
 }
+
+/* Toolbar */
 
 .toolbar {
   position: absolute;
@@ -129,6 +140,8 @@ body {
 .share {
   font-size: 18px;
 }
+
+/* Corner decorations */
 
 .corner {
   position: absolute;
@@ -163,6 +176,8 @@ body {
   border-width: 0 2px 2px 0;
 }
 
+/* Side decorations */
+
 .side-mark {
   position: absolute;
   top: 69%;
@@ -189,6 +204,53 @@ body {
   border-radius: 3px;
   background: #777;
 }
+
+/* Message animation */
+
+.message-animation {
+  animation: messagePop 0.35s ease;
+}
+
+@keyframes messagePop {
+  0% {
+    opacity: 0.75;
+    transform: translateX(-50%) scale(0.97);
+  }
+
+  50% {
+    opacity: 1;
+    transform: translateX(-50%) scale(1.015);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
+  }
+}
+
+/* Image fade */
+
+@keyframes imageFade {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Click feedback */
+
+.message-card:active {
+  box-shadow:
+    0 2px 3px #777,
+    0 8px 16px rgba(0, 0, 0, 0.18);
+}
+
+/* Mobile */
 
 @media (max-width: 420px) {
   .message-card {
