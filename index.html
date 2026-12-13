@@ -7,32 +7,35 @@
   <title>cortis says hi</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <div class="frame">
-    <div class="corner top-left"></div>
-    <div class="corner top-right"></div>
-    <div class="corner bottom-left"></div>
-    <div class="corner bottom-right"></div>
 
-    <span class="side-mark left-mark"></span>
-    <span class="side-mark right-mark"></span>
-    <span class="bottom-mark"></span>
+    <div class="top-mark">
+      <img src="icon.jpg" alt="Profile icon" class="profile-icon">
+      <span class="profile-name">CROTOS</span>
     </div>
 
-    <main class="message-card" aria-live="polite">
-      <header class="profile">
-        <img class="avatar" src="icon.jpg" alt="profile icon">
-        <span class="username">CROTOS</span>
-      </header>
+    <div class="bottom-mark"></div>
 
-      <section class="message-content">
-        <p class="message-text"></p>
-
-        <div class="image-wrap">
-          <img class="message-image" alt="">
+    <main class="message-card" id="message-card">
+      <div class="message-content">
+        <div class="message-text" id="message-text">
+          <span class="sender-name" id="sender-name"></span>
+          <span class="message-body" id="message-body"></span>
         </div>
-      </section>
+
+        <div class="image-wrap" id="image-wrap">
+          <img
+            src=""
+            alt="Message image"
+            class="message-image"
+            id="message-image"
+          >
+        </div>
+      </div>
     </main>
+
   </div>
 
   <script src="script.js"></script>
