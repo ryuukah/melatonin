@@ -33,10 +33,48 @@ body {
   display: none !important;
 }
 
+/* Profile header */
+.top-mark {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  position: absolute;
+  top: 7.6%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 340px;
+  max-width: calc(100vw - 36px);
+
+  padding: 0 2px 9px;
+  min-height: 34px;
+}
+
+.profile-icon {
+  width: 22px;
+  height: 22px;
+
+  object-fit: cover;
+
+  border: 1.5px solid white;
+  border-radius: 4px;
+
+  box-shadow: 0 0 2px #555;
+}
+
+.profile-name {
+  font-size: 11px;
+  font-weight: 500;
+
+  white-space: nowrap;
+  letter-spacing: -.25px;
+}
+
 /* Main message card */
 .message-card {
   position: absolute;
-  top: 7.6%;
+  top: calc(7.6% + 34px);
   left: 50%;
   transform: translateX(-50%);
 
@@ -58,36 +96,6 @@ body {
   user-select: none;
 
   transition: box-shadow 0.3s ease;
-}
-
-/* Profile */
-.profile {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-
-  padding: 0 2px 9px;
-  min-height: 34px;
-}
-
-.avatar {
-  width: 22px;
-  height: 22px;
-
-  object-fit: cover;
-
-  border: 1.5px solid white;
-  border-radius: 4px;
-
-  box-shadow: 0 0 2px #555;
-}
-
-.username {
-  font-size: 11px;
-  font-weight: 500;
-
-  white-space: nowrap;
-  letter-spacing: -.25px;
 }
 
 /* Message bubble */
@@ -117,7 +125,7 @@ body {
   overflow-wrap: anywhere;
 }
 
-/* Sender name above message */
+/* Sender name */
 .sender-name {
   display: block;
 
@@ -219,8 +227,13 @@ body {
 
 /* Mobile */
 @media (max-width: 420px) {
-  .message-card {
+  .top-mark {
     top: 8%;
+    width: min(340px, calc(100vw - 28px));
+  }
+
+  .message-card {
+    top: calc(8% + 34px);
     width: min(340px, calc(100vw - 28px));
   }
 }
