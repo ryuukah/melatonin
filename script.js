@@ -5,13 +5,13 @@ const messageImage = document.querySelector(".message-image");
 
 const messages = [
   {
-    text: "wat are we eating tonite"
+    text: "what are we eating tonite (no kebab)"
   },
   {
     text: "@martin WHY THE FUCK AREN'T YOU AT PRACTICE RN"
   },
   {
-    text: "are we doing anpanman?"
+    text: "can someone text me the scheduele for tmrw?"
   },
   {
     text: "LMAOOAOA",
@@ -22,7 +22,7 @@ const messages = [
     text: "james says its cold and to bring a jacket"
   },
   {
-    text: "does anyone want . a matcha"
+    text: "who tf used my credit card and spent 20 dollars on ROBUX out of all things"
   },
   {
     text: "i'm eating your food @gayloser",
