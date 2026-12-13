@@ -298,3 +298,15 @@ body {
     border-radius: 13px;
   }
 }
+
+/* FIX: Add proper space between profile header and message bubble */
+.top-mark {
+  margin-bottom: 124px !important;
+  position: relative;
+  z-index: 2;
+}
+
+.message-content {
+  position: relative;
+  z-index: 1;
+}
