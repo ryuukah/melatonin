@@ -20,8 +20,7 @@ const messages = [
   {
     sender: "kono",
     text: "LMAOOAOA",
-    image: "gaeul.jpg",
-    alt: "Gaeul saying hi"
+    image: "martin.jpg",
   },
   {
     sender: "princess",
@@ -34,8 +33,7 @@ const messages = [
   {
     sender: "kono",
     text: "i'm eating your food @gayloser",
-    image: "pretty.jpg",
-    alt: "Snow-covered trees"
+    image: "kono.jpg",
   },
   {
     sender: "martini",
